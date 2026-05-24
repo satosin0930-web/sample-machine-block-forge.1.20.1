@@ -1,0 +1,8 @@
+{
+  "parent": "block/orientable",
+  "textures": {
+    "front": "sample_block:block/sample_machine_block_front",
+    "side": "sample_block:block/sample_machine_block_side",
+    "top": "sample_block:block/sample_machine_block_side"
+  }
+}

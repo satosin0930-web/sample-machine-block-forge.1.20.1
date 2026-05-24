@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "sample_block:block/sample_machine_block"
+    },
+    "facing=east": {
+      "model": "sample_block:block/sample_machine_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "sample_block:block/sample_machine_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "sample_block:block/sample_machine_block",
+      "y": 270
+    }
+  }
+}

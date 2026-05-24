@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "sample_block:block/sample_block"
+    }
+  }
+}
